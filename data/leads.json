@@ -1,8 +1,23 @@
 {
-  "syncedAt": "2026-11-27T21:47:21.287632+00:00",
+  "syncedAt": "2026-11-28T20:43:01.592423+00:00",
   "dealCount": 27,
   "lookbackDays": 30,
   "leads": [
+    {
+      "id": "1546",
+      "title": "[webform] Conquest Dynamics",
+      "org": "Conquest Dynamics",
+      "owner": "Cherokee",
+      "status": "open",
+      "value": 0,
+      "currency": "USD",
+      "sourceChannel": "Web forms",
+      "sourceOrigin": "WebForms",
+      "pathway": null,
+      "sourceEnv": null,
+      "createdAt": "2026-11-27 23:01:15",
+      "closedAt": null
+    },
     {
       "id": "1545",
       "title": "Millenium Smoke Shop",
@@ -391,21 +406,6 @@
       "pathway": null,
       "sourceEnv": "Production",
       "createdAt": "2026-10-31 03:55:08",
-      "closedAt": null
-    },
-    {
-      "id": "1513",
-      "title": "testmilner.com+mTzBCzR",
-      "org": "testmilner.com",
-      "owner": "TOT Success",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": "Production",
-      "createdAt": "2026-10-29 13:21:53",
       "closedAt": null
     }
   ]
