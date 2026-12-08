@@ -1,8 +1,23 @@
 {
-  "syncedAt": "2026-12-06T21:03:53.313195+00:00",
-  "dealCount": 34,
+  "syncedAt": "2026-12-08T02:45:39.579112+00:00",
+  "dealCount": 29,
   "lookbackDays": 30,
   "leads": [
+    {
+      "id": "1562",
+      "title": "Pipedrive \u2014 Inbound inquiry",
+      "org": "Pipedrive",
+      "owner": "Cherokee",
+      "status": "open",
+      "value": 0,
+      "currency": "USD",
+      "sourceChannel": null,
+      "sourceOrigin": "API",
+      "pathway": null,
+      "sourceEnv": null,
+      "createdAt": "2026-12-07 21:34:00",
+      "closedAt": null
+    },
     {
       "id": "1560",
       "title": "print.direct+uqLqNO2",
@@ -154,21 +169,6 @@
       "closedAt": null
     },
     {
-      "id": "1550",
-      "title": "[webform] Zaphyre",
-      "org": "Zaphyre",
-      "owner": "Cherokee",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": "Web forms",
-      "sourceOrigin": "WebForms",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-12-01 20:00:29",
-      "closedAt": null
-    },
-    {
       "id": "1549",
       "title": "vapesocietysupplies.com+DB9VAkq",
       "org": null,
@@ -196,51 +196,6 @@
       "pathway": null,
       "sourceEnv": "Production",
       "createdAt": "2026-11-30 22:32:43",
-      "closedAt": null
-    },
-    {
-      "id": "1547",
-      "title": "[webform] Manic SEO",
-      "org": "Manic SEO",
-      "owner": "Cherokee",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": "Web forms",
-      "sourceOrigin": "WebForms",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-11-30 07:49:41",
-      "closedAt": null
-    },
-    {
-      "id": "1546",
-      "title": "[webform] Conquest Dynamics",
-      "org": "Conquest Dynamics",
-      "owner": "Cherokee",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": "Web forms",
-      "sourceOrigin": "WebForms",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-11-27 23:01:15",
-      "closedAt": null
-    },
-    {
-      "id": "1545",
-      "title": "Millenium Smoke Shop",
-      "org": "Millenium Smoke Shop",
-      "owner": "Anne",
-      "status": "open",
-      "value": 299,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-11-25 19:22:19",
       "closedAt": null
     },
     {
@@ -481,36 +436,6 @@
       "pathway": null,
       "sourceEnv": "Production",
       "createdAt": "2026-11-09 17:02:24",
-      "closedAt": null
-    },
-    {
-      "id": "1522",
-      "title": "packproworldwides.com+K5Av41N",
-      "org": "packproworldwides.com",
-      "owner": "TOT Success",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": "Production",
-      "createdAt": "2026-11-07 00:21:19",
-      "closedAt": null
-    },
-    {
-      "id": "1521",
-      "title": "Primal Glass",
-      "org": "Primal Glass",
-      "owner": "Anne",
-      "status": "open",
-      "value": 2500,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-11-06 21:46:40",
       "closedAt": null
     }
   ]
