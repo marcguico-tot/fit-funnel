@@ -1,8 +1,23 @@
 {
-  "syncedAt": "2026-12-11T06:22:33.208218+00:00",
-  "dealCount": 29,
+  "syncedAt": "2026-12-12T06:20:15.941178+00:00",
+  "dealCount": 28,
   "lookbackDays": 30,
   "leads": [
+    {
+      "id": "1568",
+      "title": "whisperingpinestacticalgunsmithing.com+5SIiisg",
+      "org": "whisperingpinestacticalgunsmithing.com",
+      "owner": "TOT Success",
+      "status": "won",
+      "value": 25,
+      "currency": "USD",
+      "sourceChannel": null,
+      "sourceOrigin": "API",
+      "pathway": null,
+      "sourceEnv": "Production",
+      "createdAt": "2026-12-11 15:12:16",
+      "closedAt": "2026-12-11 15:18:30"
+    },
     {
       "id": "1567",
       "title": "age-gate-test.local+Qonayvj",
@@ -99,7 +114,7 @@
       "org": "Davidoff",
       "owner": "Anne",
       "status": "open",
-      "value": 0,
+      "value": 299,
       "currency": "USD",
       "sourceChannel": null,
       "sourceOrigin": "API",
@@ -196,21 +211,6 @@
       "pathway": null,
       "sourceEnv": null,
       "createdAt": "2026-12-02 11:17:54",
-      "closedAt": null
-    },
-    {
-      "id": "1552",
-      "title": "Aladdin Glass & Vape",
-      "org": "Aladdin Glass & Vape",
-      "owner": "Anne",
-      "status": "open",
-      "value": 299,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-12-02 00:27:27",
       "closedAt": null
     },
     {
@@ -421,21 +421,6 @@
       "pathway": null,
       "sourceEnv": "Production",
       "createdAt": "2026-11-12 15:56:16",
-      "closedAt": null
-    },
-    {
-      "id": "1529",
-      "title": "Vape On Wholesale: Nicotine",
-      "org": "Vape On Wholesale: Nicotine",
-      "owner": "Austin O'Brion",
-      "status": "open",
-      "value": 2500,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "ManuallyCreated",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-11-11 13:20:50",
       "closedAt": null
     }
   ]
