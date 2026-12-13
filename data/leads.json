@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-12T06:20:15.941178+00:00",
-  "dealCount": 28,
+  "syncedAt": "2026-12-13T05:00:03.811227+00:00",
+  "dealCount": 27,
   "lookbackDays": 30,
   "leads": [
     {
@@ -406,21 +406,6 @@
       "pathway": null,
       "sourceEnv": "Production",
       "createdAt": "2026-11-16 00:12:25",
-      "closedAt": null
-    },
-    {
-      "id": "1530",
-      "title": "maxdelivers.com+qxCNHxZ",
-      "org": "maxdelivers.com",
-      "owner": "TOT Success",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": "Production",
-      "createdAt": "2026-11-12 15:56:16",
       "closedAt": null
     }
   ]
