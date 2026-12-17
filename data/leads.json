@@ -1,8 +1,38 @@
 {
-  "syncedAt": "2026-12-16T21:29:47.315458+00:00",
-  "dealCount": 35,
+  "syncedAt": "2026-12-17T18:11:50.494190+00:00",
+  "dealCount": 36,
   "lookbackDays": 30,
   "leads": [
+    {
+      "id": "1584",
+      "title": "[webform] Coralbay Payments",
+      "org": "Coralbay Payments",
+      "owner": "Cherokee",
+      "status": "open",
+      "value": 0,
+      "currency": "USD",
+      "sourceChannel": "Web forms",
+      "sourceOrigin": "WebForms",
+      "pathway": null,
+      "sourceEnv": null,
+      "createdAt": "2026-12-17 13:25:23",
+      "closedAt": null
+    },
+    {
+      "id": "1583",
+      "title": "[webform] dotFIT LLC",
+      "org": "dotFIT LLC",
+      "owner": "Cherokee",
+      "status": "open",
+      "value": 0,
+      "currency": "USD",
+      "sourceChannel": "Web forms",
+      "sourceOrigin": "WebForms",
+      "pathway": null,
+      "sourceEnv": null,
+      "createdAt": "2026-12-16 22:00:26",
+      "closedAt": null
+    },
     {
       "id": "1582",
       "title": "[webform] Kats Botanicals",
@@ -511,21 +541,6 @@
       "pathway": null,
       "sourceEnv": "Production",
       "createdAt": "2026-11-17 20:47:12",
-      "closedAt": null
-    },
-    {
-      "id": "1537",
-      "title": "smooth-circle-company.ch+PAf1ZB2",
-      "org": "smooth-circle-company.ch",
-      "owner": "TOT Success",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": "Production",
-      "createdAt": "2026-11-17 11:53:37",
       "closedAt": null
     }
   ]
