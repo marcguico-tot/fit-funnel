@@ -1,8 +1,38 @@
 {
-  "syncedAt": "2026-12-17T18:11:50.494190+00:00",
+  "syncedAt": "2026-12-18T17:58:06.381810+00:00",
   "dealCount": 36,
   "lookbackDays": 30,
   "leads": [
+    {
+      "id": "1586",
+      "title": "zigzagsupply.com+MxJcfQK",
+      "org": "zigzagsupply.com",
+      "owner": "TOT Success",
+      "status": "open",
+      "value": 0,
+      "currency": "USD",
+      "sourceChannel": null,
+      "sourceOrigin": "API",
+      "pathway": null,
+      "sourceEnv": "Production",
+      "createdAt": "2026-12-18 16:31:28",
+      "closedAt": null
+    },
+    {
+      "id": "1585",
+      "title": "test-zig-zag-wraps.myshopify.com+TXOUre4",
+      "org": "test-zig-zag-wraps.myshopify.com",
+      "owner": "TOT Success",
+      "status": "open",
+      "value": 0,
+      "currency": "USD",
+      "sourceChannel": null,
+      "sourceOrigin": "API",
+      "pathway": null,
+      "sourceEnv": "Production",
+      "createdAt": "2026-12-17 21:12:38",
+      "closedAt": null
+    },
     {
       "id": "1584",
       "title": "[webform] Coralbay Payments",
@@ -319,21 +349,6 @@
       "closedAt": "2026-12-14 20:40:04"
     },
     {
-      "id": "1562",
-      "title": "Pipedrive \u2014 Inbound inquiry",
-      "org": "Pipedrive",
-      "owner": "Cherokee",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-12-07 21:34:00",
-      "closedAt": null
-    },
-    {
       "id": "1560",
       "title": "print.direct+uqLqNO2",
       "org": "print.direct",
@@ -526,21 +541,6 @@
       "pathway": null,
       "sourceEnv": "Production",
       "createdAt": "2026-11-21 11:46:25",
-      "closedAt": null
-    },
-    {
-      "id": "1538",
-      "title": "rebud.com+5qtf2oL",
-      "org": "rebud.com",
-      "owner": "TOT Success",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": "Production",
-      "createdAt": "2026-11-17 20:47:12",
       "closedAt": null
     }
   ]
