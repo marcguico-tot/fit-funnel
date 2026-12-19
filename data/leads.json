@@ -1,8 +1,38 @@
 {
-  "syncedAt": "2026-12-18T17:58:06.381810+00:00",
-  "dealCount": 36,
+  "syncedAt": "2026-12-19T17:26:35.246210+00:00",
+  "dealCount": 38,
   "lookbackDays": 30,
   "leads": [
+    {
+      "id": "1588",
+      "title": "Stratus Smoke & Vape",
+      "org": "Stratus Smoke & Vape",
+      "owner": "Anne",
+      "status": "open",
+      "value": 0,
+      "currency": "USD",
+      "sourceChannel": null,
+      "sourceOrigin": "API",
+      "pathway": null,
+      "sourceEnv": null,
+      "createdAt": "2026-12-18 21:38:11",
+      "closedAt": null
+    },
+    {
+      "id": "1587",
+      "title": "Dummy Vapes",
+      "org": "Dummy Vapes",
+      "owner": "Anne",
+      "status": "open",
+      "value": 0,
+      "currency": "USD",
+      "sourceChannel": null,
+      "sourceOrigin": "API",
+      "pathway": null,
+      "sourceEnv": null,
+      "createdAt": "2026-12-18 18:38:09",
+      "closedAt": null
+    },
     {
       "id": "1586",
       "title": "zigzagsupply.com+MxJcfQK",
@@ -21,14 +51,14 @@
     {
       "id": "1585",
       "title": "test-zig-zag-wraps.myshopify.com+TXOUre4",
-      "org": "test-zig-zag-wraps.myshopify.com",
+      "org": "zigzag.com",
       "owner": "TOT Success",
       "status": "open",
       "value": 0,
       "currency": "USD",
       "sourceChannel": null,
       "sourceOrigin": "API",
-      "pathway": null,
+      "pathway": "Age Verification for Tobacco / Vape / Nicotine",
       "sourceEnv": "Production",
       "createdAt": "2026-12-17 21:12:38",
       "closedAt": null
