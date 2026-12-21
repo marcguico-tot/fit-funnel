@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-20T17:35:44.236787+00:00",
-  "dealCount": 38,
+  "syncedAt": "2026-12-21T21:25:30.140282+00:00",
+  "dealCount": 37,
   "lookbackDays": 30,
   "leads": [
     {
@@ -556,21 +556,6 @@
       "pathway": "Other",
       "sourceEnv": null,
       "createdAt": "2026-11-23 21:55:24",
-      "closedAt": null
-    },
-    {
-      "id": "1539",
-      "title": "negewa.de+50p7j9R",
-      "org": "negewa.de",
-      "owner": "TOT Success",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": "Production",
-      "createdAt": "2026-11-21 11:46:25",
       "closedAt": null
     }
   ]
