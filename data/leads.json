@@ -1,8 +1,38 @@
 {
-  "syncedAt": "2026-12-22T19:47:59.502510+00:00",
-  "dealCount": 37,
+  "syncedAt": "2026-12-23T19:26:34.271309+00:00",
+  "dealCount": 39,
   "lookbackDays": 30,
   "leads": [
+    {
+      "id": "1590",
+      "title": "thedrardisshow.com+sDyQy0A",
+      "org": "thedrardisshow.com",
+      "owner": "TOT Success",
+      "status": "open",
+      "value": 0,
+      "currency": "USD",
+      "sourceChannel": null,
+      "sourceOrigin": "API",
+      "pathway": null,
+      "sourceEnv": "Production",
+      "createdAt": "2026-12-23 16:55:53",
+      "closedAt": null
+    },
+    {
+      "id": "1589",
+      "title": "traceablefriends.com+8KQEtYf",
+      "org": "traceablefriends.com",
+      "owner": "TOT Success",
+      "status": "open",
+      "value": 0,
+      "currency": "USD",
+      "sourceChannel": null,
+      "sourceOrigin": "API",
+      "pathway": null,
+      "sourceEnv": "Production",
+      "createdAt": "2026-12-23 16:29:52",
+      "closedAt": null
+    },
     {
       "id": "1588",
       "title": "Stratus Smoke & Vape",
@@ -170,15 +200,15 @@
     },
     {
       "id": "1577",
-      "title": "[webform] Vincent Wei organization",
-      "org": "Vincent Wei organization",
+      "title": "HTown MTS d/b/a JellyPuffs \u2014 WooCommerce PACT & Excise",
+      "org": "HTown MTS d/b/a JellyPuffs",
       "owner": "Cherokee",
       "status": "open",
-      "value": 0,
+      "value": 1520,
       "currency": "USD",
       "sourceChannel": "Web forms",
       "sourceOrigin": "WebForms",
-      "pathway": null,
+      "pathway": "PACT + Excise for Tobacco / Vape / Nicotine",
       "sourceEnv": null,
       "createdAt": "2026-12-15 19:35:48",
       "closedAt": null
@@ -383,7 +413,7 @@
       "title": "print.direct+uqLqNO2",
       "org": "print.direct",
       "owner": "TOT Success",
-      "status": "open",
+      "status": "lost",
       "value": 0,
       "currency": "USD",
       "sourceChannel": null,
@@ -391,7 +421,7 @@
       "pathway": null,
       "sourceEnv": "Production",
       "createdAt": "2026-12-05 09:28:26",
-      "closedAt": null
+      "closedAt": "2026-12-23 17:16:14"
     },
     {
       "id": "1559",
