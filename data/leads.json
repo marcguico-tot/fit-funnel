@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-24T19:22:01.674595+00:00",
-  "dealCount": 39,
+  "syncedAt": "2026-12-25T19:10:37.046739+00:00",
+  "dealCount": 34,
   "lookbackDays": 30,
   "leads": [
     {
@@ -244,36 +244,6 @@
       "closedAt": null
     },
     {
-      "id": "1576",
-      "title": "[webform] UNALTERED Athletics",
-      "org": "UNALTERED Athletics",
-      "owner": "Cherokee",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": "Web forms",
-      "sourceOrigin": "WebForms",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-12-15 15:43:35",
-      "closedAt": null
-    },
-    {
-      "id": "1575",
-      "title": "[webform] Triquetra",
-      "org": "Triquetra",
-      "owner": "Cherokee",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": "Web forms",
-      "sourceOrigin": "WebForms",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-12-15 14:21:29",
-      "closedAt": null
-    },
-    {
       "id": "1574",
       "title": "[webform] Stina Armalis organization",
       "org": "Stina Armalis organization",
@@ -331,21 +301,6 @@
       "pathway": null,
       "sourceEnv": null,
       "createdAt": "2026-12-14 20:08:35",
-      "closedAt": null
-    },
-    {
-      "id": "1570",
-      "title": "[webform] Nexus Mercantile Group LLC",
-      "org": "Nexus Mercantile Group LLC",
-      "owner": "Cherokee",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": "Web forms",
-      "sourceOrigin": "WebForms",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-12-14 19:38:56",
       "closedAt": null
     },
     {
@@ -556,36 +511,6 @@
       "pathway": null,
       "sourceEnv": "Production",
       "createdAt": "2026-11-30 22:32:43",
-      "closedAt": null
-    },
-    {
-      "id": "1544",
-      "title": "zigzag.com",
-      "org": "zigzag.com",
-      "owner": "Austin O'Brion",
-      "status": "open",
-      "value": 2500,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "ManuallyCreated",
-      "pathway": "Age Verification for Tobacco / Vape / Nicotine",
-      "sourceEnv": null,
-      "createdAt": "2026-11-24 21:27:11",
-      "closedAt": null
-    },
-    {
-      "id": "1543",
-      "title": "[webform] P&L Sales Group, Inc.",
-      "org": "P&L Sales Group, Inc.",
-      "owner": "Sales at Token of Trust",
-      "status": "open",
-      "value": 2500,
-      "currency": "USD",
-      "sourceChannel": "Web forms",
-      "sourceOrigin": "WebForms",
-      "pathway": "PACT + Excise for Tobacco / Vape / Nicotine",
-      "sourceEnv": null,
-      "createdAt": "2026-11-24 20:17:05",
       "closedAt": null
     }
   ]
