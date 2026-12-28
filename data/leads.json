@@ -1,8 +1,23 @@
 {
-  "syncedAt": "2026-12-27T18:20:06.041621+00:00",
-  "dealCount": 33,
+  "syncedAt": "2026-12-28T23:10:37.922103+00:00",
+  "dealCount": 29,
   "lookbackDays": 30,
   "leads": [
+    {
+      "id": "1593",
+      "title": "[webform] Banyan Botanicals",
+      "org": "Banyan Botanicals",
+      "owner": "Cherokee",
+      "status": "open",
+      "value": 0,
+      "currency": "USD",
+      "sourceChannel": "Web forms",
+      "sourceOrigin": "WebForms",
+      "pathway": null,
+      "sourceEnv": null,
+      "createdAt": "2026-12-28 21:58:33",
+      "closedAt": null
+    },
     {
       "id": "1592",
       "title": "societysplant.com+3gwJ8ZK",
@@ -64,36 +79,6 @@
       "closedAt": null
     },
     {
-      "id": "1588",
-      "title": "Stratus Smoke & Vape",
-      "org": "Stratus Smoke & Vape",
-      "owner": "Anne",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-12-18 21:38:11",
-      "closedAt": null
-    },
-    {
-      "id": "1587",
-      "title": "Dummy Vapes",
-      "org": "Dummy Vapes",
-      "owner": "Anne",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-12-18 18:38:09",
-      "closedAt": null
-    },
-    {
       "id": "1586",
       "title": "zigzagsupply.com+MxJcfQK",
       "org": "zigzagsupply.com",
@@ -121,51 +106,6 @@
       "pathway": "Age Verification for Tobacco / Vape / Nicotine",
       "sourceEnv": "Production",
       "createdAt": "2026-12-17 21:12:38",
-      "closedAt": null
-    },
-    {
-      "id": "1584",
-      "title": "[webform] Coralbay Payments",
-      "org": "Coralbay Payments",
-      "owner": "Cherokee",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": "Web forms",
-      "sourceOrigin": "WebForms",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-12-17 13:25:23",
-      "closedAt": null
-    },
-    {
-      "id": "1583",
-      "title": "[webform] dotFIT LLC",
-      "org": "dotFIT LLC",
-      "owner": "Cherokee",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": "Web forms",
-      "sourceOrigin": "WebForms",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-12-16 22:00:26",
-      "closedAt": null
-    },
-    {
-      "id": "1582",
-      "title": "[webform] Kats Botanicals",
-      "org": "Kats Botanicals",
-      "owner": "Cherokee",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": "Web forms",
-      "sourceOrigin": "WebForms",
-      "pathway": null,
-      "sourceEnv": null,
-      "createdAt": "2026-12-16 20:46:15",
       "closedAt": null
     },
     {
@@ -308,7 +248,7 @@
       "title": "whisperingpinestacticalgunsmithing.com+5SIiisg",
       "org": "whisperingpinestacticalgunsmithing.com",
       "owner": "TOT Success",
-      "status": "won",
+      "status": "lost",
       "value": 25,
       "currency": "USD",
       "sourceChannel": null,
@@ -316,7 +256,7 @@
       "pathway": null,
       "sourceEnv": "Production",
       "createdAt": "2026-12-11 15:12:16",
-      "closedAt": "2026-12-11 15:18:30"
+      "closedAt": "2026-12-27 20:27:41"
     },
     {
       "id": "1567",
