@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-29T20:36:20.111699+00:00",
-  "dealCount": 29,
+  "syncedAt": "2026-12-30T23:48:20.000923+00:00",
+  "dealCount": 28,
   "lookbackDays": 30,
   "leads": [
     {
@@ -53,15 +53,15 @@
       "title": "thedrardisshow.com+sDyQy0A",
       "org": "thedrardisshow.com",
       "owner": "TOT Success",
-      "status": "open",
-      "value": 0,
+      "status": "won",
+      "value": 50,
       "currency": "USD",
       "sourceChannel": null,
       "sourceOrigin": "API",
       "pathway": null,
       "sourceEnv": "Production",
       "createdAt": "2026-12-23 16:55:53",
-      "closedAt": null
+      "closedAt": "2026-12-30 19:51:34"
     },
     {
       "id": "1589",
@@ -422,21 +422,6 @@
       "sourceEnv": "Production",
       "createdAt": "2026-12-01 06:02:22",
       "closedAt": "2026-12-01 06:02:22"
-    },
-    {
-      "id": "1548",
-      "title": "delicious-thing-void.wpcomstaging.com+IvbVluZ",
-      "org": "delicious-thing-void.wpcomstaging.com",
-      "owner": "TOT Success",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": "Production",
-      "createdAt": "2026-11-30 22:32:43",
-      "closedAt": null
     }
   ]
 }
