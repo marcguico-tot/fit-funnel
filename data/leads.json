@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-30T23:48:20.000923+00:00",
-  "dealCount": 28,
+  "syncedAt": "2026-12-31T20:23:21.903865+00:00",
+  "dealCount": 27,
   "lookbackDays": 30,
   "leads": [
     {
@@ -407,21 +407,6 @@
       "sourceEnv": "Production",
       "createdAt": "2026-12-01 22:14:43",
       "closedAt": null
-    },
-    {
-      "id": "1549",
-      "title": "vapesocietysupplies.com+DB9VAkq",
-      "org": null,
-      "owner": "TOT Success",
-      "status": "lost",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": "Production",
-      "createdAt": "2026-12-01 06:02:22",
-      "closedAt": "2026-12-01 06:02:22"
     }
   ]
 }
