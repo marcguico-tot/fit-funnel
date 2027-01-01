@@ -1,8 +1,23 @@
 {
-  "syncedAt": "2026-12-31T20:23:21.903865+00:00",
+  "syncedAt": "2027-01-01T20:39:14.771161+00:00",
   "dealCount": 27,
   "lookbackDays": 30,
   "leads": [
+    {
+      "id": "1594",
+      "title": "[webform] drops.st",
+      "org": "drops.st",
+      "owner": "Cherokee",
+      "status": "open",
+      "value": 0,
+      "currency": "USD",
+      "sourceChannel": "Web forms",
+      "sourceOrigin": "WebForms",
+      "pathway": null,
+      "sourceEnv": null,
+      "createdAt": "2027-01-01 15:38:50",
+      "closedAt": null
+    },
     {
       "id": "1593",
       "title": "[webform] Banyan Botanicals",
@@ -391,21 +406,6 @@
       "pathway": null,
       "sourceEnv": null,
       "createdAt": "2026-12-03 17:09:17",
-      "closedAt": null
-    },
-    {
-      "id": "1551",
-      "title": "vitauthority.com+jsprJvq",
-      "org": "vitauthority.com",
-      "owner": "TOT Success",
-      "status": "open",
-      "value": 0,
-      "currency": "USD",
-      "sourceChannel": null,
-      "sourceOrigin": "API",
-      "pathway": null,
-      "sourceEnv": "Production",
-      "createdAt": "2026-12-01 22:14:43",
       "closedAt": null
     }
   ]
